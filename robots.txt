@@ -1,0 +1,6 @@
+# All search engines allow
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://realestate-seo.netlify.app/sitemap.xml
